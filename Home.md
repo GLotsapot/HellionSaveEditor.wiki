@@ -1,0 +1,23 @@
+# Welcome to the Hellion Save Editor wiki!
+
+## Installation
+1. Create a folder (any name will do) in the same folder that holds your Hellion save files.
+1. Copy **HellionSaveEditor.exe** and **Newtonsoft.Json.dll** into the folder you created
+1. Double-click HellionSaveEditor.exe (make sure your Hellion Server is not currently running)
+
+If everything goes as planned, it should start by telling you the name of the save file that it's loaded. If you get a message that it hasn't found a save file then you've most likely have it in the wrong location (it looks for *.save files in the parent directory)
+
+## Usage
+### Character Editing
+You can choose the first option to list all the character names that it's found in the save game. 
+Use option two to select the character you wish to edit. It will let you know if it's found it which will enable additional editing options
+The final third option will let you fill that players health up to the maximum.
+
+### Ship/Module Editing
+The first option will let you list ships in the save game. It has a filter option to help limit the results.
+Use option two to select the module you wish to edit. It will let you know if it's found it which will enable additional editing options.
+
+The editing options will let you:
+* Fill all the resource tanks (it will list what the current resources are before the fill)
+* Fix all the parts on the ship putting them up to their maximum health (it will list what the current health of the items before they get fixed)
+* Fix Room Air will set the Air Quality and Pressure of all the rooms
