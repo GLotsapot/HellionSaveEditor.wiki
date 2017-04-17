@@ -3,11 +3,12 @@
 ## Prerequisites
 * Microsoft .NET 4.5.2
 * Newtonsoft.Json 10.0.1
+* A private Hellion server that you have access to the *.save files of
 
 ## Installation
 1. Create a folder (any name will do) in the same folder that holds your Hellion save files.
 1. Copy **HellionSaveEditor.exe** and **Newtonsoft.Json.dll** into the folder you created
-1. Double-click HellionSaveEditor.exe (make sure your Hellion Server is not currently running)
+1. Double-click HellionSaveEditor.exe (**make sure your Hellion Server is not currently running**)
 
 If everything goes as planned, it should start by telling you the name of the save file that it's loaded. If you get a message that it hasn't found a save file then you've most likely have it in the wrong location (it looks for *.save files in the parent directory)
 
