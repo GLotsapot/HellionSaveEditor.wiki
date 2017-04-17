@@ -1,5 +1,9 @@
 # Welcome to the Hellion Save Editor wiki!
 
+## Prerequisites
+* Microsoft .NET 4.5.2
+* Newtonsoft.Json 10.0.1
+
 ## Installation
 1. Create a folder (any name will do) in the same folder that holds your Hellion save files.
 1. Copy **HellionSaveEditor.exe** and **Newtonsoft.Json.dll** into the folder you created
