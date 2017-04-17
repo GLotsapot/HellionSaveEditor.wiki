@@ -21,3 +21,6 @@ The editing options will let you:
 * Fill all the resource tanks (it will list what the current resources are before the fill)
 * Fix all the parts on the ship putting them up to their maximum health (it will list what the current health of the items before they get fixed)
 * Fix Room Air will set the Air Quality and Pressure of all the rooms
+
+# Saving you changes
+When you finally quit out of the editor, it will ask you if you want to save your changes. If you say Yes, it will make a backup of the original file and save your changes to disk
