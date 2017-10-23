@@ -1,5 +1,8 @@
 # Welcome to the Hellion Save Editor wiki!
 
+Official Application forum can be accessed via the STEAM community.
+https://steamcommunity.com/app/588210/discussions/0/133262848294314205/
+
 ## Prerequisites
 * Microsoft .NET 4.5.2
 * Newtonsoft.Json 10.0.1
