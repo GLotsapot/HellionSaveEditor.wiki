@@ -11,7 +11,7 @@ https://steamcommunity.com/app/588210/discussions/0/133262848294314205/
 ## Installation
 1. Create a folder (any name will do) in the same folder that holds your Hellion save files.
     * Example: C:\\SteamCMD\\Hellion\\SaveEditor\\
-1. Copy **HellionSaveEditor.exe** and **Newtonsoft.Json.dll** into the folder you created
+1. Copy **HellionSaveEditor.exe**, **HellionData.dll**, and **Newtonsoft.Json.dll** into the folder you created
 1. **Make sure your Hellion Server is not currently running**. Failing to do so will cause you to not edit the most recent save game
 1. Double-click HellionSaveEditor.exe
 
